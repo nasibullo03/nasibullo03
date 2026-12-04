@@ -1,0 +1,39 @@
+name: Update all-time commit chart
+
+on:
+  schedule:
+    - cron: "23 2 1 * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "scripts/generate_commit_history.py"
+      - ".github/workflows/all-time-commit-chart.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Generate the all-time commit chart
+        run: python scripts/generate_commit_history.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated chart
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update all-time commit chart"
+          file_pattern: assets/commit-history.svg

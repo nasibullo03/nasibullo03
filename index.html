@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <script>
+    (function () {
+      var theme = "dark";
+      try {
+        var saved = localStorage.getItem("color-scheme");
+        if (saved === "light" || saved === "dark") {
+          theme = saved;
+        }
+      } catch (e) {}
+      var meta = document.querySelector('meta[name="color-scheme"]');
+      if (meta) meta.setAttribute("content", theme);
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+
+  <title>Насибулло Халилов — Junior C# (.NET) разработчик</title>
+  <meta name="description" content="Портфолио и резюме Junior C# (.NET) разработчика: проекты на WPF, Windows Forms и консольных приложениях C#, ООП, LINQ, коллекции и Git.">
+  <meta property="og:title" content="Насибулло Халилов — Junior C# (.NET) разработчик">
+  <meta property="og:description" content="Портфолио Junior C# / .NET разработчика: реальные учебные и пет-проекты на C#, ООП, LINQ, WPF и Windows Forms.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nasibullo03.github.io/nasibullo03/">
+  <meta property="og:image" content="https://nasibullo03.github.io/nasibullo03/assets/images/og-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <a href="#hero-title" class="skip-link visually-hidden">Перейти к основному содержанию</a>
+
+  <div class="ambient-bg" aria-hidden="true">
+    <span class="ambient-orb ambient-orb-violet"></span>
+    <span class="ambient-orb ambient-orb-blue"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="NK.dev — На главную">
+        <span class="brand-mark" aria-hidden="true">NK</span>
+        <span class="brand-text">NK<span class="brand-dot">.dev</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#about" data-section="about">Обо мне</a>
+        <a href="#skills" data-section="skills">Навыки</a>
+        <a href="#projects" data-section="projects">Проекты</a>
+        <a href="#education" data-section="education">Образование</a>
+        <a href="#contacts" data-section="contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-pressed="false"
+          aria-label="Переключить на светлую тему"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-toggle-text">Тема</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Открыт к предложениям • Офис (Худжанд / Бустон)</span>
+          </div>
+
+          <h1 id="hero-title" tabindex="-1">Насибулло Халилов</h1>
+          <p class="hero-role">Junior C# (.NET) разработчик</p>
+          <p class="hero-description">
+            Создаю структурированные решения на C# и .NET. Уверенная база ООП, работа с коллекциями, LINQ и Git.
+          </p>
+
+          <div class="hero-actions">
+            <a href="assets/resume.pdf" download class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Скачать резюме (PDF)</span>
+            </a>
+            <a href="https://t.me/nasibullo2003" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              <span>Написать в Telegram</span>
+            </a>
+            <a href="#projects" class="btn btn-ghost">
+              <span>Смотреть проекты</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="ide-window" aria-label="Интерактивная карточка кода C#">
+            <div class="ide-header">
+              <div class="ide-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="ide-title">NK.Portfolio.sln</span>
+              <div class="ide-tabs" role="tablist" aria-label="Файлы профиля">
+                <button type="button" id="tab-developer" class="ide-tab is-active" role="tab" aria-selected="true" aria-controls="ide-panel" data-tab="developer">Developer.cs</button>
+                <button type="button" id="tab-skills" class="ide-tab" role="tab" aria-selected="false" aria-controls="ide-panel" data-tab="skills" tabindex="-1">Skills.linq</button>
+                <button type="button" id="tab-contacts" class="ide-tab" role="tab" aria-selected="false" aria-controls="ide-panel" data-tab="contacts" tabindex="-1">Contacts.json</button>
+              </div>
+            </div>
+
+            <div id="ide-panel" class="ide-body" role="tabpanel" aria-labelledby="tab-developer">
+              <pre class="ide-pre"><code id="ide-code" class="language-csharp">public record Developer(
+    string Name = "Насибулло Халилов",
+    string Role = "Junior C# / .NET",
+    string Location = "Худжанд / Бустон",
+    string[] Stack = ["C#", ".NET", "OOP", "LINQ", "Git"]
+);</code></pre>
+            </div>
+
+            <div class="ide-toolbar">
+              <button type="button" id="ide-run-btn" class="ide-run-btn">
+                <span aria-hidden="true">▶</span>
+                <span>dotnet run</span>
+              </button>
+              <span id="ide-status" class="ide-status">Ready</span>
+            </div>
+
+            <div id="ide-console" class="ide-console" aria-live="polite" hidden></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">01 // Профиль</span>
+          <h2 id="about-heading">Обо мне</h2>
+        </div>
+
+        <div class="about-card spotlight-card">
+          <p class="about-text">
+            Начинающий C# / .NET разработчик с профильной университетской базой (2 курса направления «Прикладная информатика» в КемГУ). Уверенно владею базовым синтаксисом C#, принципами ООП и Git, умею самостоятельно разбираться в задачах по официальной документации (Microsoft Learn, Metanit). Ищу стартовую позицию Junior C# разработчика в офисе для развития в команде на коммерческих проектах.
+          </p>
+
+          <ul class="about-facts">
+            <li>
+              <span class="fact-value">4 проекта</span>
+              <span class="fact-label">Публичный C# код на GitHub</span>
+            </li>
+            <li>
+              <span class="fact-value">2 курса</span>
+              <span class="fact-label">КемГУ, «Прикладная информатика»</span>
+            </li>
+            <li>
+              <span class="fact-value">C# / .NET</span>
+              <span class="fact-label">ООП, LINQ, WPF, Windows Forms</span>
+            </li>
+            <li>
+              <span class="fact-value">Офис</span>
+              <span class="fact-label">Худжанд / Бустон (Чкаловск)</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">02 // Стек</span>
+          <h2 id="skills-heading">Технические навыки</h2>
+          <p class="section-subtitle">
+            Нажмите на подсвеченный навык со значком <span class="legend-dot" aria-hidden="true"></span>, чтобы увидеть, в каких C#-проектах он применён.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card spotlight-card">
+            <h3>Язык C#</h3>
+            <ul class="skill-tags">
+              <li><span class="skill-chip">Value &amp; Reference Types</span></li>
+              <li><span class="skill-chip">decimal</span></li>
+              <li><span class="skill-chip">Nullable-типы</span></li>
+              <li><span class="skill-chip">ref / out</span></li>
+              <li><span class="skill-chip">StringBuilder</span></li>
+              <li><span class="skill-chip">Boxing / Unboxing</span></li>
+              <li><span class="skill-chip">try / catch / finally</span></li>
+              <li><button type="button" class="skill-tag" data-skill="using" aria-pressed="false">using</button></li>
+            </ul>
+          </article>
+
+          <article class="skill-card spotlight-card">
+            <h3>ООП</h3>
+            <ul class="skill-tags">
+              <li><button type="button" class="skill-tag" data-skill="Классы и структуры" aria-pressed="false">Классы и структуры</button></li>
+              <li><span class="skill-chip">Инкапсуляция</span></li>
+              <li><span class="skill-chip">Свойства</span></li>
+              <li><span class="skill-chip">Модификаторы доступа</span></li>
+              <li><button type="button" class="skill-tag" data-skill="Наследование" aria-pressed="false">Наследование</button></li>
+              <li><button type="button" class="skill-tag" data-skill="virtual / override" aria-pressed="false">virtual / override</button></li>
+              <li><button type="button" class="skill-tag" data-skill="Абстрактные классы" aria-pressed="false">Абстрактные классы</button></li>
+              <li><button type="button" class="skill-tag" data-skill="Интерфейсы" aria-pressed="false">Интерфейсы</button></li>
+              <li><span class="skill-chip">Перегрузка методов</span></li>
+              <li><span class="skill-chip">static</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card spotlight-card">
+            <h3>Коллекции и LINQ</h3>
+            <ul class="skill-tags">
+              <li><span class="skill-chip">Массивы</span></li>
+              <li><button type="button" class="skill-tag" data-skill="List<T>" aria-pressed="false">List&lt;T&gt;</button></li>
+              <li><span class="skill-chip">Generics (where T :)</span></li>
+              <li><span class="skill-chip">LINQ (Where, Select, OrderBy, FirstOrDefault)</span></li>
+              <li><button type="button" class="skill-tag" data-skill="Делегаты" aria-pressed="false">Делегаты (Action, Func)</button></li>
+              <li><button type="button" class="skill-tag" data-skill="Лямбда-выражения" aria-pressed="false">Лямбда-выражения</button></li>
+              <li><span class="skill-chip">async / await и Task</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card spotlight-card">
+            <h3>Платформа и IDE</h3>
+            <ul class="skill-tags">
+              <li><button type="button" class="skill-tag" data-skill="Windows Forms" aria-pressed="false">Windows Forms</button></li>
+              <li><button type="button" class="skill-tag" data-skill="базовый XAML" aria-pressed="false">базовый XAML</button></li>
+              <li><span class="skill-chip">.NET CLI (dotnet new, dotnet run)</span></li>
+              <li><span class="skill-chip">Visual Studio</span></li>
+              <li><span class="skill-chip">VS Code</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card spotlight-card">
+            <h3>Контроль версий</h3>
+            <ul class="skill-tags">
+              <li><span class="skill-chip">Git (clone, add, commit, push, pull, merge)</span></li>
+              <li><span class="skill-chip">Ветки и разрешение конфликтов</span></li>
+              <li><span class="skill-chip">GitHub</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card spotlight-card">
+            <h3>Дополнительно</h3>
+            <ul class="skill-tags">
+              <li><button type="button" class="skill-tag" data-skill="Алгоритмы" aria-pressed="false">Алгоритмы (LeetCode)</button></li>
+              <li><span class="skill-chip">Чтение техдокументации</span></li>
+              <li><span class="skill-chip">Продвинутый MS Excel / Word</span></li>
+              <li><span class="skill-chip">AI-ассистенты в IDE</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">03 // Портфолио</span>
+          <h2 id="projects-heading">Проекты на C#</h2>
+          <p class="section-subtitle">
+            Только публичные C#-репозитории, код и архитектуру которых я могу подробно разобрать на собеседовании.
+          </p>
+        </div>
+
+        <div class="projects-controls">
+          <div class="filter-group" role="group" aria-label="Фильтр проектов по категории">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Все (4)</button>
+            <button type="button" class="filter-btn" data-filter="gui" aria-pressed="false">Desktop GUI (2)</button>
+            <button type="button" class="filter-btn" data-filter="oop" aria-pressed="false">ООП и паттерны (3)</button>
+            <button type="button" class="filter-btn" data-filter="console" aria-pressed="false">Console (2)</button>
+          </div>
+
+          <div id="skill-filter-banner" class="skill-filter-banner" hidden>
+            <span>Применение навыка: <strong id="active-skill-name"></strong></span>
+            <button type="button" id="reset-skill-filter" class="reset-skill-btn">Сбросить</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+
+        <noscript>
+          <div class="noscript-projects">
+            <article class="project-card">
+              <h3>Programing-Labs — Сборник математических и графических задач</h3>
+              <p>C#, WPF, XAML, .NET Framework 4.7.2, ScottPlot — Лабы 1–6 (КемГУ).</p>
+              <a href="https://github.com/nasibullo03/Programing-Labs" target="_blank" rel="noopener noreferrer">Открыть на GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>Matrix — Калькулятор «Квадратная матрица»</h3>
+              <p>C#, Windows Forms, SVG.NET — перегрузка операторов, определитель, делегаты.</p>
+              <a href="https://github.com/nasibullo03/Matrix" target="_blank" rel="noopener noreferrer">Открыть на GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>console-text-editor — Консольный текстовый редактор</h3>
+              <p>C#, .NET 5.0 — паттерн Memento, XmlSerializer, WinAPI P/Invoke.</p>
+              <a href="https://github.com/nasibullo03/console-text-editor" target="_blank" rel="noopener noreferrer">Открыть на GitHub</a>
+            </article>
+            <article class="project-card">
+              <h3>OOP-C-Sharp — Модель электронных документов на ООП</h3>
+              <p>C#, .NET 5.0 — наследование, конструкторные цепочки, virtual / override.</p>
+              <a href="https://github.com/nasibullo03/OOP-C-Sharp" target="_blank" rel="noopener noreferrer">Открыть на GitHub</a>
+            </article>
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <section id="education" class="section" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">04 // База</span>
+          <h2 id="education-heading">Образование и языки</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card spotlight-card">
+            <h3>Образование и саморазвитие</h3>
+            <ul class="timeline-list">
+              <li>
+                <span class="timeline-period">2021 – 2023</span>
+                <div>
+                  <strong>Кемеровский государственный университет (КемГУ), Россия</strong>
+                  <p>Направление «Прикладная информатика (в экономике)» — неоконченное высшее (завершены 2 курса).</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-period">Практика</span>
+                <div>
+                  <strong>Самостоятельное обучение</strong>
+                  <p>Курсы на SoloLearn, практика алгоритмов на LeetCode, изучение C# и .NET по официальной документации Microsoft Learn и порталу Metanit.</p>
+                </div>
+              </li>
+              <li>
+                <span class="timeline-period">Языковая программа</span>
+                <div>
+                  <strong>Программа EAMP (при Посольстве США)</strong>
+                  <p>Интенсивное обучение английскому языку.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="edu-card spotlight-card">
+            <h3>Владение языками</h3>
+            <div class="lang-list">
+              <div class="lang-item">
+                <div class="lang-header">
+                  <strong>Русский</strong>
+                  <span class="lang-level">Свободный (рабочий)</span>
+                </div>
+                <div class="lang-bar" aria-hidden="true">
+                  <span style="width: 96%"></span>
+                </div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-header">
+                  <strong>Английский</strong>
+                  <span class="lang-level">Pre-Intermediate (A2–B1)</span>
+                </div>
+                <p class="lang-note">Уверенное чтение технической документации и справочников.</p>
+                <div class="lang-bar" aria-hidden="true">
+                  <span style="width: 52%"></span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section" data-reveal>
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">05 // Связь</span>
+          <h2 id="contacts-heading">Контакты</h2>
+          <p class="section-subtitle">Открыт к предложениям на позицию Junior C# / .NET разработчика в офисе.</p>
+        </div>
+
+        <div class="contacts-grid">
+          <a href="https://t.me/nasibullo2003" target="_blank" rel="noopener noreferrer" class="contact-card spotlight-card">
+            <span class="contact-label">Telegram</span>
+            <strong class="contact-value">@nasibullo2003</strong>
+            <span class="contact-meta">Быстрый ответ в мессенджере →</span>
+          </a>
+
+          <div class="contact-card spotlight-card contact-card-with-copy">
+            <a href="mailto:nasibullo.khalilov@bk.ru" class="contact-link-area">
+              <span class="contact-label">Email</span>
+              <strong class="contact-value">nasibullo.khalilov@bk.ru</strong>
+              <span class="contact-meta">Открыть почтовый клиент →</span>
+            </a>
+            <button type="button" class="copy-btn" data-copy="nasibullo.khalilov@bk.ru" data-label="Email скопирован!" aria-label="Скопировать Email">Копировать</button>
+          </div>
+
+          <a href="https://github.com/nasibullo03" target="_blank" rel="noopener noreferrer" class="contact-card spotlight-card">
+            <span class="contact-label">GitHub</span>
+            <strong class="contact-value">github.com/nasibullo03</strong>
+            <span class="contact-meta">Профиль и исходный код →</span>
+          </a>
+
+          <div class="contact-card spotlight-card contact-card-with-copy">
+            <a href="tel:+992553003108" class="contact-link-area">
+              <span class="contact-label">Телефон</span>
+              <strong class="contact-value">+992 55 300 31 08</strong>
+              <span class="contact-meta">Позвонить →</span>
+            </a>
+            <button type="button" class="copy-btn" data-copy="+992553003108" data-label="Телефон скопирован!" aria-label="Скопировать телефон">Копировать</button>
+          </div>
+
+          <div class="contact-card spotlight-card contact-location">
+            <span class="contact-label">Локация и формат</span>
+            <strong class="contact-value">Худжанд / Бустон (Чкаловск)</strong>
+            <span class="contact-meta">Готов к работе в офисе</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Насибулло Халилов · Junior C# (.NET) разработчик</p>
+      <a href="#hero" class="footer-top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Мобильная навигация">
+    <a href="#hero" data-section="hero" class="bottom-nav-link is-active">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+      </svg>
+      <span>Главная</span>
+    </a>
+    <a href="#skills" data-section="skills" class="bottom-nav-link">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="16 18 22 12 16 6"></polyline>
+        <polyline points="8 6 2 12 8 18"></polyline>
+      </svg>
+      <span>Навыки</span>
+    </a>
+    <a href="#projects" data-section="projects" class="bottom-nav-link">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+        <line x1="8" y1="21" x2="16" y2="21"></line>
+        <line x1="12" y1="17" x2="12" y2="21"></line>
+      </svg>
+      <span>Проекты</span>
+    </a>
+    <a href="#contacts" data-section="contacts" class="bottom-nav-link">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span>Контакты</span>
+    </a>
+  </nav>
+
+  <dialog id="project-dialog" class="project-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <span id="dialog-kicker" class="dialog-kicker">C# / .NET</span>
+          <h2 id="dialog-title" class="dialog-title">Проект</h2>
+        </div>
+        <button type="button" id="dialog-close-btn" class="dialog-close-btn" aria-label="Закрыть окно" autofocus>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="dialog-body" class="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

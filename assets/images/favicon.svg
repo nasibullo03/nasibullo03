@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="NK.dev">
+  <defs>
+    <linearGradient id="nk-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0B1120"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#nk-grad)" stroke-width="2.5"/>
+  <path d="M16 42V22h4.6l9.8 13V22h4.2v20h-4.4l-10-13.2V42H16zm23.5 0V22h4.3v8.7L51 22h5.2l-8.1 9.5L56.6 42h-5.4l-7.4-9v9h-4.3z" fill="#F8FAFC"/>
+  <circle cx="54" cy="14" r="3.5" fill="#10B981"/>
+</svg>

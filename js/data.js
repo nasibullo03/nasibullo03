@@ -62,7 +62,7 @@
     "Делегаты": ["matrix"],
     "Лямбда-выражения": ["programing-labs", "console-text-editor"],
     "Windows Forms": ["matrix"],
-    "базовый XAML": ["programing-labs"],
+    "WPF / XAML": ["programing-labs"],
     "Алгоритмы": ["programing-labs", "matrix"]
   };
 

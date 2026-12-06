@@ -1152,6 +1152,12 @@ a {
   color: var(--accent-text);
 }
 
+.inline-link {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* Bottom Tab Bar (Mobile < 768px only) */
 .bottom-nav {
   display: none;

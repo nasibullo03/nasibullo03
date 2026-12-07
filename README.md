@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="header.png" alt="Nasibullo Khalilov — GitHub profile banner" width="100%">
+  <a href="https://nasibullo03.github.io/">
+    <img src="assets/banner.svg" alt="Nasibullo Khalilov — Junior C# / .NET Developer" width="100%">
+  </a>
 </p>
 
 <p align="center">
-  <strong>Junior C# / .NET Developer</strong> · C# · WPF · Windows Forms · .NET
+  <strong>Junior C# / .NET Developer</strong> · C# · WPF · Windows Forms · OOP · LINQ · Git
 </p>
 
 <p align="center">
@@ -11,8 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://nasibullo03.github.io/nasibullo03/">
+  <a href="https://nasibullo03.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-Live%20Website-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Open live portfolio website">
+  </a>
+  <a href="https://nasibullo03.github.io/assets/resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-Download%20PDF-10B981?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download resume PDF">
   </a>
   <a href="https://github.com/nasibullo03?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-Browse%20repositories-181717?style=for-the-badge&logo=github" alt="Browse my repositories">
@@ -29,7 +34,7 @@
 
 I'm an early-career developer focused on **C# and .NET**, backed by a two-year university foundation in Applied Informatics (Kemerovo State University). My public repositories cover desktop applications in **WPF** and **Windows Forms**, object-oriented design patterns, XML serialization, and numerical/sorting algorithms. I also practice data structures and algorithms on **[LeetCode](https://leetcode.com/u/nasibullo03/)**.
 
-- Interactive portfolio, demos, and PDF resume: **[nasibullo03.github.io/nasibullo03](https://nasibullo03.github.io/nasibullo03/)**
+- Interactive portfolio, demos, and PDF resume: **[nasibullo03.github.io](https://nasibullo03.github.io/)** · **[Resume (PDF)](https://nasibullo03.github.io/assets/resume.pdf)**
 - Currently seeking a **Junior C# / .NET** position (Khujand / Buston, office).
 
 ## Technologies
@@ -140,5 +145,5 @@ I'm an early-career developer focused on **C# and .NET**, backed by a two-year u
 </p>
 
 <p align="center">
-  <a href="https://nasibullo03.github.io/nasibullo03/">Portfolio</a> · <a href="https://github.com/nasibullo03">GitHub</a> · <a href="https://leetcode.com/u/nasibullo03/">LeetCode</a>
+  <a href="https://nasibullo03.github.io/">Portfolio</a> · <a href="https://nasibullo03.github.io/assets/resume.pdf">Resume (PDF)</a> · <a href="https://github.com/nasibullo03">GitHub</a> · <a href="https://leetcode.com/u/nasibullo03/">LeetCode</a>
 </p>

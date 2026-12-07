@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 260" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1100" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#131A2E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <clipPath id="bannerClip">
+      <rect width="1100" height="260" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <rect width="1100" height="260" rx="20" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="1098" height="258" rx="19" stroke="#1E293B" stroke-width="2"/>
+    <rect x="0" y="0" width="1100" height="6" fill="url(#topAccent)"/>
+
+    <circle cx="980" cy="65" r="105" fill="#7C3AED" fill-opacity="0.14"/>
+    <circle cx="880" cy="215" r="85" fill="#2563EB" fill-opacity="0.10"/>
+
+    <!-- Status Pill -->
+    <rect x="48" y="34" width="388" height="32" rx="16" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45"/>
+    <circle cx="68" cy="50" r="5" fill="#10B981"/>
+    <text x="84" y="55" fill="#A7F3D0" font-family="Consolas, monospace" font-size="13.5" font-weight="700">JUNIOR C# / .NET DEVELOPER · OPEN TO WORK</text>
+
+    <!-- Main Identity -->
+    <text x="48" y="118" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800">Насибулло Халилов</text>
+    <text x="48" y="154" fill="#A78BFA" font-family="Consolas, Segoe UI, monospace" font-size="18.5" font-weight="600">C# · .NET · OOP · WPF / XAML · Windows Forms · LINQ · Git</text>
+
+    <!-- Stack & Focus Pills -->
+    <rect x="48" y="186" width="170" height="40" rx="10" fill="#162033" stroke="#283548"/>
+    <text x="66" y="211" fill="#F8FAFC" font-family="Consolas, monospace" font-size="14" font-weight="700">4 C# Projects</text>
+
+    <rect x="232" y="186" width="150" height="40" rx="10" fill="#162033" stroke="#283548"/>
+    <text x="250" y="211" fill="#C4B5FD" font-family="Consolas, monospace" font-size="14" font-weight="600">WPF &amp; XAML</text>
+
+    <rect x="396" y="186" width="166" height="40" rx="10" fill="#162033" stroke="#283548"/>
+    <text x="414" y="211" fill="#93C5FD" font-family="Consolas, monospace" font-size="14" font-weight="600">Windows Forms</text>
+
+    <rect x="576" y="186" width="184" height="40" rx="10" fill="#162033" stroke="#283548"/>
+    <text x="594" y="211" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Худжанд / Бустон</text>
+
+    <!-- Right Mini IDE Terminal Card -->
+    <rect x="796" y="34" width="256" height="192" rx="14" fill="#111827" stroke="#334155"/>
+    <rect x="796" y="34" width="256" height="32" rx="14" fill="#1E293B"/>
+    <rect x="796" y="54" width="256" height="12" fill="#1E293B"/>
+    <circle cx="816" cy="50" r="4.5" fill="#EF4444"/>
+    <circle cx="832" cy="50" r="4.5" fill="#F59E0B"/>
+    <circle cx="848" cy="50" r="4.5" fill="#10B981"/>
+    <text x="866" y="54" fill="#94A3B8" font-family="Consolas, monospace" font-size="11.5" font-weight="600">Developer.cs</text>
+
+    <text x="814" y="92" fill="#94A3B8" font-family="Consolas, monospace" font-size="12.5">$ dotnet build</text>
+    <text x="814" y="118" fill="#34D399" font-family="Consolas, monospace" font-size="13" font-weight="700">✓ Build succeeded</text>
+    <text x="814" y="142" fill="#CBD5E1" font-family="Consolas, monospace" font-size="12">0 Warning(s), 0 Error(s)</text>
+    <line x1="814" y1="160" x2="1034" y2="160" stroke="#1E293B" stroke-width="1"/>
+    <text x="814" y="184" fill="#93C5FD" font-family="Consolas, monospace" font-size="12.5" font-weight="700">nasibullo03.github.io</text>
+    <text x="814" y="206" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="12">Portfolio · PDF Resume</text>
+  </g>
+</svg>
